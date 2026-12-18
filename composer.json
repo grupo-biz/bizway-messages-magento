@@ -2,6 +2,7 @@
     "name": "grupo-biz/bizway-messages-magento",
     "description": "WhatsApp order notifications for Magento 2, sent through the Bizway Mensagens API",
     "type": "magento2-module",
+    "version": "1.0.0",
     "license": "MIT",
     "keywords": ["magento2", "whatsapp", "order notifications", "bizway"],
     "support": { "issues": "https://github.com/grupo-biz/bizway-messages-magento/issues" },
