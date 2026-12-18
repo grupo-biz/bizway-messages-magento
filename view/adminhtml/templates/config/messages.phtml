@@ -1,0 +1,14 @@
+<?php
+/**
+ * @var \Bizway\Messages\Block\Adminhtml\Config\MessagesByStatus $block
+ * @var \Magento\Framework\Escaper $escaper
+ */
+$element = $block->getElement();
+?>
+<input type="hidden" id="<?= $escaper->escapeHtmlAttr($element->getHtmlId()) ?>"
+       name="<?= $escaper->escapeHtmlAttr($element->getName()) ?>"
+       value="<?= $escaper->escapeHtmlAttr((string)$element->getValue()) ?>"/>
+<div id="bizway-messages-by-status"></div>
+<script type="text/x-magento-init">
+    {"*": {"Bizway_Messages/js/settings": <?= /* @noEscape */ $block->getScriptConfig() ?>}}
+</script>

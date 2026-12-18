@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Event/etc/events.xsd">
+    <!-- Inside the order's own transaction: a rolled back order leaves no message behind. -->
+    <event name="sales_order_save_after">
+        <observer name="bizway_messages_queue" instance="Bizway\Messages\Observer\QueueOnStatusChange"/>
+    </event>
+</config>

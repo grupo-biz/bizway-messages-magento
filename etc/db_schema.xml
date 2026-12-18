@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<schema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Setup/Declaration/Schema/etc/schema.xsd">
+    <table name="bizway_messages_message" resource="sales" engine="innodb" comment="Bizway Messages: one WhatsApp message per order and status">
+        <column xsi:type="int" name="message_id" unsigned="true" nullable="false" identity="true" comment="Message ID"/>
+        <column xsi:type="int" name="order_id" unsigned="true" nullable="false" comment="Order ID"/>
+        <column xsi:type="varchar" name="order_increment_id" length="50" nullable="true" comment="Order Number"/>
+        <column xsi:type="smallint" name="store_id" unsigned="true" nullable="true" comment="Store View ID"/>
+        <column xsi:type="varchar" name="order_status" length="32" nullable="false" comment="Order Status That Started the Message"/>
+        <column xsi:type="varchar" name="state" length="16" nullable="false" default="waiting" comment="State"/>
+        <column xsi:type="varchar" name="reason" length="64" nullable="true" comment="Reason Code"/>
+        <column xsi:type="varchar" name="phone" length="32" nullable="true" comment="Masked Phone"/>
+        <column xsi:type="text" name="request" nullable="true" comment="Request, kept only until it is accepted"/>
+        <column xsi:type="varchar" name="idempotency_key" length="64" nullable="false" comment="Idempotency Key"/>
+        <column xsi:type="varchar" name="api_message_id" length="64" nullable="true" comment="Message ID at Bizway Mensagens"/>
+        <column xsi:type="smallint" name="attempts" unsigned="true" nullable="false" default="0" comment="Attempts"/>
+        <column xsi:type="timestamp" name="queued_at" on_update="false" nullable="false" default="CURRENT_TIMESTAMP" comment="Queued At"/>
+        <column xsi:type="timestamp" name="next_attempt_at" on_update="false" nullable="false" default="CURRENT_TIMESTAMP" comment="Next Attempt At"/>
+        <column xsi:type="timestamp" name="sent_at" on_update="false" nullable="true" comment="Accepted At"/>
+        <constraint xsi:type="primary" referenceId="PRIMARY">
+            <column name="message_id"/>
+        </constraint>
+        <constraint xsi:type="unique" referenceId="BIZWAY_MESSAGES_MESSAGE_ORDER_ID_ORDER_STATUS">
+            <column name="order_id"/>
+            <column name="order_status"/>
+        </constraint>
+        <constraint xsi:type="foreign" referenceId="BIZWAY_MESSAGES_MESSAGE_ORDER_ID_SALES_ORDER_ENTITY_ID" table="bizway_messages_message"
+                    column="order_id" referenceTable="sales_order" referenceColumn="entity_id" onDelete="CASCADE"/>
+        <index referenceId="BIZWAY_MESSAGES_MESSAGE_STATE_NEXT_ATTEMPT_AT" indexType="btree">
+            <column name="state"/>
+            <column name="next_attempt_at"/>
+        </index>
+        <index referenceId="BIZWAY_MESSAGES_MESSAGE_QUEUED_AT" indexType="btree">
+            <column name="queued_at"/>
+        </index>
+    </table>
+    <table name="bizway_messages_consent" resource="sales" engine="innodb" comment="Bizway Messages: who agreed in the checkout">
+        <column xsi:type="int" name="quote_id" unsigned="true" nullable="false" comment="Cart ID"/>
+        <column xsi:type="text" name="wording" nullable="true" comment="The Sentence the Customer Agreed To"/>
+        <column xsi:type="timestamp" name="agreed_at" on_update="false" nullable="false" default="CURRENT_TIMESTAMP" comment="Agreed At"/>
+        <constraint xsi:type="primary" referenceId="PRIMARY">
+            <column name="quote_id"/>
+        </constraint>
+    </table>
+</schema>

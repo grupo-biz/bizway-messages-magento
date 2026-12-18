@@ -1,0 +1,42 @@
+# A clean Magento to develop and test the module. See dev/README.md.
+name: bizway-messages-magento-${MAGENTO:-2.4.9}
+services:
+  php:
+    build:
+      context: .
+      args: { PHP_VERSION: "${PHP_VERSION:-8.4}" }
+    command: php -S 0.0.0.0:8080 -t /app/pub /app/phpserver/router.php
+    environment:
+      PHP_CLI_SERVER_WORKERS: "6"
+      # The simulated API below. Point it at a real one with API_URL=https://api-stg.messages.bizway.com.br
+      CONFIG__DEFAULT__BIZWAY_MESSAGES__CONNECTION__API_URL: ${API_URL:-http://fake-api:8081}
+    ports: ["127.0.0.1:${PORT:-4780}:8080"]
+    volumes:
+      - app:/app
+      - ..:/module
+      - ..:/app/app/code/Bizway/Messages
+    depends_on:
+      db: { condition: service_healthy }
+      search: { condition: service_healthy }
+  fake-api:
+    image: php:8.4-cli
+    command: php -S 0.0.0.0:8081 /fake-api.php
+    volumes: ["./fake-api.php:/fake-api.php:ro"]
+  db:
+    image: mariadb:${MARIADB:-11.8}
+    command: --log-bin-trust-function-creators=1
+    environment: { MARIADB_ROOT_PASSWORD: magento, MARIADB_DATABASE: magento }
+    volumes: [db:/var/lib/mysql]
+    healthcheck: { test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"], interval: 3s, retries: 40 }
+  search:
+    # SEARCH_IMAGE uses an image you already have, for example when the download keeps failing.
+    image: ${SEARCH_IMAGE:-opensearchproject/opensearch:${OPENSEARCH:-3}}
+    environment:
+      discovery.type: single-node
+      DISABLE_SECURITY_PLUGIN: "true"
+      DISABLE_INSTALL_DEMO_CONFIG: "true"
+      OPENSEARCH_JAVA_OPTS: -Xms512m -Xmx512m
+    healthcheck: { test: ["CMD-SHELL", "curl -sf localhost:9200"], interval: 5s, retries: 40 }
+volumes:
+  app:
+  db:

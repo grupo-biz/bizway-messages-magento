@@ -1,0 +1,605 @@
+Waiting
+Aguardando
+En espera
+In attesa
+Wartet
+
+Being sent
+Enviando
+Enviando
+In invio
+Wird gesendet
+
+Sent
+Enviada
+Enviado
+Inviato
+Gesendet
+
+Delivered
+Entregue
+Entregado
+Consegnato
+Zugestellt
+
+Read
+Lida
+Leído
+Letto
+Gelesen
+
+Failed
+Falhou
+Falló
+Non riuscito
+Fehlgeschlagen
+
+Given up
+Desistiu
+Abandonado
+Abbandonato
+Aufgegeben
+
+Not sent
+Não enviada
+No enviado
+Non inviato
+Nicht gesendet
+
+I want updates about this order from %1 on WhatsApp.
+Quero receber da %1 as novidades deste pedido no WhatsApp.
+Quiero recibir de %1 las novedades de este pedido por WhatsApp.
+Voglio ricevere da %1 gli aggiornamenti su questo ordine via WhatsApp.
+Ich möchte von %1 Neuigkeiten zu dieser Bestellung per WhatsApp erhalten.
+
+The customer did not agree to WhatsApp messages in the checkout.
+O cliente não aceitou receber mensagens no WhatsApp ao finalizar a compra.
+El cliente no aceptó recibir mensajes de WhatsApp al finalizar la compra.
+Il cliente non ha accettato i messaggi WhatsApp durante il checkout.
+Der Kunde hat WhatsApp-Nachrichten an der Kasse nicht zugestimmt.
+
+The phone in the address is not valid. Check the area code and country.
+O telefone do endereço não é válido. Confira o DDD e o país.
+El teléfono de la dirección no es válido. Revisa el código de área y el país.
+Il telefono nell'indirizzo non è valido. Controlla il prefisso e il paese.
+Die Telefonnummer in der Adresse ist ungültig. Prüfen Sie Vorwahl und Land.
+
+There is no message for this status any more. Check Stores > Configuration > Bizway Mensagens.
+Não há mais mensagem para este status. Confira em Lojas > Configuração > Bizway Mensagens.
+Ya no hay un mensaje para este estado. Revisa Tiendas > Configuración > Bizway Mensagens.
+Non c'è più un messaggio per questo stato. Controlla Negozi > Configurazione > Bizway Mensagens.
+Für diesen Status gibt es keine Nachricht mehr. Prüfen Sie Shops > Konfiguration > Bizway Mensagens.
+
+Bizway Mensagens did not answer.
+O Bizway Mensagens não respondeu.
+Bizway Mensagens no respondió.
+Bizway Mensagens non ha risposto.
+Bizway Mensagens hat nicht geantwortet.
+
+Unexpected error. See var/log/bizway_messages.log.
+Erro inesperado. Veja var/log/bizway_messages.log.
+Error inesperado. Consulta var/log/bizway_messages.log.
+Errore imprevisto. Vedi var/log/bizway_messages.log.
+Unerwarteter Fehler. Siehe var/log/bizway_messages.log.
+
+The API key no longer works. Create another one in Bizway Mensagens and save it in the settings.
+A chave de API não funciona mais. Crie outra no Bizway Mensagens e salve nas configurações.
+La clave de API ya no funciona. Crea otra en Bizway Mensagens y guárdala en la configuración.
+La chiave API non funziona più. Creane un'altra in Bizway Mensagens e salvala nelle impostazioni.
+Der API-Schlüssel funktioniert nicht mehr. Erstellen Sie in Bizway Mensagens einen neuen und speichern Sie ihn in den Einstellungen.
+
+The API key may not send messages. Give it the permission to send in Bizway Mensagens.
+A chave de API não pode enviar mensagens. Dê a ela a permissão de envio no Bizway Mensagens.
+La clave de API no puede enviar mensajes. Dale el permiso de envío en Bizway Mensagens.
+La chiave API non può inviare messaggi. Concedile il permesso di invio in Bizway Mensagens.
+Der API-Schlüssel darf keine Nachrichten senden. Geben Sie ihm in Bizway Mensagens die Berechtigung zum Senden.
+
+The API key does not accept the address of this server. Add it to the list of the key in Bizway Mensagens.
+A chave de API não aceita o endereço deste servidor. Inclua-o na lista da chave no Bizway Mensagens.
+La clave de API no acepta la dirección de este servidor. Agrégala a la lista de la clave en Bizway Mensagens.
+La chiave API non accetta l'indirizzo di questo server. Aggiungilo all'elenco della chiave in Bizway Mensagens.
+Der API-Schlüssel akzeptiert die Adresse dieses Servers nicht. Tragen Sie sie in Bizway Mensagens in die Liste des Schlüssels ein.
+
+The Bizway Mensagens account is suspended. Contact their support.
+A conta do Bizway Mensagens está suspensa. Fale com o suporte deles.
+La cuenta de Bizway Mensagens está suspendida. Contacta con su soporte.
+L'account Bizway Mensagens è sospeso. Contatta la loro assistenza.
+Das Konto bei Bizway Mensagens ist gesperrt. Wenden Sie sich an deren Support.
+
+The automatic messages of this month are used up in Bizway Mensagens.
+As mensagens automáticas deste mês acabaram no Bizway Mensagens.
+Los mensajes automáticos de este mes se agotaron en Bizway Mensagens.
+I messaggi automatici di questo mese sono esauriti in Bizway Mensagens.
+Die automatischen Nachrichten dieses Monats sind in Bizway Mensagens aufgebraucht.
+
+The number sent all it safely can today.
+O número já enviou hoje tudo o que pode com segurança.
+El número ya envió hoy todo lo que puede con seguridad.
+Il numero ha già inviato oggi tutto ciò che può in sicurezza.
+Die Nummer hat heute alles gesendet, was sicher möglich ist.
+
+The chosen number no longer exists in Bizway Mensagens. Choose another one in the settings.
+O número escolhido não existe mais no Bizway Mensagens. Escolha outro nas configurações.
+El número elegido ya no existe en Bizway Mensagens. Elige otro en la configuración.
+Il numero scelto non esiste più in Bizway Mensagens. Scegline un altro nelle impostazioni.
+Die gewählte Nummer gibt es in Bizway Mensagens nicht mehr. Wählen Sie in den Einstellungen eine andere.
+
+The number is not connected. Connect it again in Bizway Mensagens.
+O número não está conectado. Conecte-o de novo no Bizway Mensagens.
+El número no está conectado. Conéctalo de nuevo en Bizway Mensagens.
+Il numero non è connesso. Ricollegalo in Bizway Mensagens.
+Die Nummer ist nicht verbunden. Verbinden Sie sie in Bizway Mensagens erneut.
+
+The number is suspended. Contact the support of Bizway Mensagens.
+O número está suspenso. Fale com o suporte do Bizway Mensagens.
+El número está suspendido. Contacta con el soporte de Bizway Mensagens.
+Il numero è sospeso. Contatta l'assistenza di Bizway Mensagens.
+Die Nummer ist gesperrt. Wenden Sie sich an den Support von Bizway Mensagens.
+
+The number was offline for too long.
+O número ficou desconectado por tempo demais.
+El número estuvo desconectado demasiado tiempo.
+Il numero è rimasto offline troppo a lungo.
+Die Nummer war zu lange offline.
+
+No clear answer from WhatsApp: the message may have arrived. Check with the customer before sending again.
+Sem resposta clara do WhatsApp: a mensagem pode ter chegado. Confirme com o cliente antes de enviar de novo.
+WhatsApp no dio una respuesta clara: el mensaje pudo haber llegado. Confirma con el cliente antes de enviarlo de nuevo.
+Nessuna risposta chiara da WhatsApp: il messaggio potrebbe essere arrivato. Verifica con il cliente prima di inviarlo di nuovo.
+Keine klare Antwort von WhatsApp: Die Nachricht kann angekommen sein. Fragen Sie den Kunden, bevor Sie sie erneut senden.
+
+WhatsApp refused the message.
+O WhatsApp recusou a mensagem.
+WhatsApp rechazó el mensaje.
+WhatsApp ha rifiutato il messaggio.
+WhatsApp hat die Nachricht abgelehnt.
+
+This phone may not have WhatsApp.
+Este telefone pode não ter WhatsApp.
+Es posible que este teléfono no tenga WhatsApp.
+Questo telefono potrebbe non avere WhatsApp.
+Dieses Telefon hat möglicherweise kein WhatsApp.
+
+Meta has a problem with the payment method of your account. Fix it in WhatsApp Manager.
+A Meta tem um problema com a forma de pagamento da sua conta. Resolva no Gerenciador do WhatsApp.
+Meta tiene un problema con el método de pago de tu cuenta. Resuélvelo en el Administrador de WhatsApp.
+Meta ha un problema con il metodo di pagamento del tuo account. Risolvilo in WhatsApp Manager.
+Meta hat ein Problem mit der Zahlungsmethode Ihres Kontos. Beheben Sie es im WhatsApp Manager.
+
+Meta refused the access token of the number. Replace it in Bizway Mensagens.
+A Meta recusou o token de acesso do número. Troque-o no Bizway Mensagens.
+Meta rechazó el token de acceso del número. Cámbialo en Bizway Mensagens.
+Meta ha rifiutato il token di accesso del numero. Sostituiscilo in Bizway Mensagens.
+Meta hat das Zugriffstoken der Nummer abgelehnt. Ersetzen Sie es in Bizway Mensagens.
+
+Meta did not deliver the message. The template may be paused or changed.
+A Meta não entregou a mensagem. O modelo pode estar pausado ou ter mudado.
+Meta no entregó el mensaje. La plantilla puede estar en pausa o haber cambiado.
+Meta non ha consegnato il messaggio. Il modello potrebbe essere in pausa o modificato.
+Meta hat die Nachricht nicht zugestellt. Die Vorlage ist möglicherweise pausiert oder geändert.
+
+Refused by Bizway Mensagens (%1).
+Recusada pelo Bizway Mensagens (%1).
+Rechazado por Bizway Mensagens (%1).
+Rifiutato da Bizway Mensagens (%1).
+Von Bizway Mensagens abgelehnt (%1).
+
+WhatsApp message not sent after 24 hours. %1
+Mensagem de WhatsApp não enviada após 24 horas. %1
+Mensaje de WhatsApp no enviado después de 24 horas. %1
+Messaggio WhatsApp non inviato dopo 24 ore. %1
+WhatsApp-Nachricht nach 24 Stunden nicht gesendet. %1
+
+WhatsApp message sent for the status "%1".
+Mensagem de WhatsApp enviada para o status "%1".
+Mensaje de WhatsApp enviado para el estado "%1".
+Messaggio WhatsApp inviato per lo stato "%1".
+WhatsApp-Nachricht für den Status „%1“ gesendet.
+
+WhatsApp message not sent. %1
+Mensagem de WhatsApp não enviada. %1
+Mensaje de WhatsApp no enviado. %1
+Messaggio WhatsApp non inviato. %1
+WhatsApp-Nachricht nicht gesendet. %1
+
+WhatsApp message not delivered. %1
+Mensagem de WhatsApp não entregue. %1
+Mensaje de WhatsApp no entregado. %1
+Messaggio WhatsApp non consegnato. %1
+WhatsApp-Nachricht nicht zugestellt. %1
+
+Choose a number from the list.
+Escolha um número da lista.
+Elige un número de la lista.
+Scegli un numero dall'elenco.
+Wählen Sie eine Nummer aus der Liste.
+
+Choose an order status for each message.
+Escolha um status de pedido para cada mensagem.
+Elige un estado de pedido para cada mensaje.
+Scegli uno stato dell'ordine per ogni messaggio.
+Wählen Sie für jede Nachricht einen Bestellstatus.
+
+Each order status can have only one message.
+Cada status de pedido pode ter só uma mensagem.
+Cada estado de pedido puede tener solo un mensaje.
+Ogni stato dell'ordine può avere un solo messaggio.
+Jeder Bestellstatus kann nur eine Nachricht haben.
+
+Choose a value for each variable of the template.
+Escolha um valor para cada variável do modelo.
+Elige un valor para cada variable de la plantilla.
+Scegli un valore per ogni variabile del modello.
+Wählen Sie für jede Variable der Vorlage einen Wert.
+
+A message can have at most %1 characters.
+Uma mensagem pode ter no máximo %1 caracteres.
+Un mensaje puede tener como máximo %1 caracteres.
+Un messaggio può avere al massimo %1 caratteri.
+Eine Nachricht darf höchstens %1 Zeichen haben.
+
+Choose a template or write a text for each order status.
+Escolha um modelo ou escreva um texto para cada status de pedido.
+Elige una plantilla o escribe un texto para cada estado de pedido.
+Scegli un modello o scrivi un testo per ogni stato dell'ordine.
+Wählen Sie für jeden Bestellstatus eine Vorlage oder schreiben Sie einen Text.
+
+This is not a Bizway Mensagens API key. It starts with wsk_.
+Esta não é uma chave de API do Bizway Mensagens. Ela começa com wsk_.
+Esta no es una clave de API de Bizway Mensagens. Empieza por wsk_.
+Questa non è una chiave API di Bizway Mensagens. Inizia con wsk_.
+Das ist kein API-Schlüssel von Bizway Mensagens. Er beginnt mit wsk_.
+
+Box in the checkout (recommended)
+Caixa de seleção ao finalizar a compra (recomendado)
+Casilla al finalizar la compra (recomendado)
+Casella nel checkout (consigliato)
+Kästchen an der Kasse (empfohlen)
+
+They already agree elsewhere, for example in the terms of the store
+Eles já aceitam em outro lugar, por exemplo nos termos da loja
+Ya aceptan en otro lugar, por ejemplo en los términos de la tienda
+Accettano già altrove, ad esempio nelle condizioni del negozio
+Sie stimmen bereits anderswo zu, zum Beispiel in den Bedingungen des Shops
+
+Phone Number
+Telefone
+Número de teléfono
+Numero di telefono
+Telefonnummer
+
+Fax
+Fax
+Fax
+Fax
+Fax
+
+WhatsApp messages are stopped because the address of this store changed, as in a test copy. To send from here, <a href="%1">type the API key again</a>.
+As mensagens de WhatsApp estão paradas porque o endereço desta loja mudou, como em uma cópia de teste. Para enviar daqui, <a href="%1">digite a chave de API de novo</a>.
+Los mensajes de WhatsApp están detenidos porque la dirección de esta tienda cambió, como en una copia de prueba. Para enviar desde aquí, <a href="%1">escribe la clave de API de nuevo</a>.
+I messaggi WhatsApp sono fermi perché l'indirizzo di questo negozio è cambiato, come in una copia di prova. Per inviare da qui, <a href="%1">digita di nuovo la chiave API</a>.
+WhatsApp-Nachrichten sind gestoppt, weil sich die Adresse dieses Shops geändert hat, wie bei einer Testkopie. Um von hier zu senden, <a href="%1">geben Sie den API-Schlüssel erneut ein</a>.
+
+WhatsApp Messages
+Mensagens de WhatsApp
+Mensajes de WhatsApp
+Messaggi WhatsApp
+WhatsApp-Nachrichten
+
+The message is back in the queue. It goes out within a minute.
+A mensagem voltou para a fila. Ela sai em até um minuto.
+El mensaje volvió a la cola. Sale en menos de un minuto.
+Il messaggio è di nuovo in coda. Parte entro un minuto.
+Die Nachricht ist wieder in der Warteschlange. Sie geht innerhalb einer Minute raus.
+
+%1 messages are back in the queue. They go out within a minute.
+%1 mensagens voltaram para a fila. Elas saem em até um minuto.
+%1 mensajes volvieron a la cola. Salen en menos de un minuto.
+%1 messaggi sono di nuovo in coda. Partono entro un minuto.
+%1 Nachrichten sind wieder in der Warteschlange. Sie gehen innerhalb einer Minute raus.
+
+Only failed messages and those given up can be sent again.
+Só dá para reenviar mensagens que falharam ou das quais se desistiu.
+Solo se pueden reenviar los mensajes fallidos o abandonados.
+Si possono inviare di nuovo solo i messaggi non riusciti o abbandonati.
+Nur fehlgeschlagene und aufgegebene Nachrichten können erneut gesendet werden.
+
+Type the API key first.
+Digite a chave de API primeiro.
+Escribe primero la clave de API.
+Digita prima la chiave API.
+Geben Sie zuerst den API-Schlüssel ein.
+
+View order
+Ver pedido
+Ver pedido
+Vedi ordine
+Bestellung ansehen
+
+First name
+Primeiro nome
+Nombre
+Nome
+Vorname
+
+Full name
+Nome completo
+Nombre completo
+Nome completo
+Vollständiger Name
+
+Order number
+Número do pedido
+Número de pedido
+Numero dell'ordine
+Bestellnummer
+
+Order total
+Total do pedido
+Total del pedido
+Totale dell'ordine
+Bestellsumme
+
+Order status
+Status do pedido
+Estado del pedido
+Stato dell'ordine
+Bestellstatus
+
+Payment method
+Forma de pagamento
+Método de pago
+Metodo di pagamento
+Zahlungsmethode
+
+Carrier
+Transportadora
+Transportista
+Corriere
+Versanddienst
+
+Tracking number
+Código de rastreio
+Número de seguimiento
+Numero di tracciamento
+Sendungsnummer
+
+Store name
+Nome da loja
+Nombre de la tienda
+Nome del negozio
+Name des Shops
+
+The list could not be loaded. Try again.
+Não foi possível carregar a lista. Tente de novo.
+No se pudo cargar la lista. Inténtalo de nuevo.
+Impossibile caricare l'elenco. Riprova.
+Die Liste konnte nicht geladen werden. Versuchen Sie es erneut.
+
+Choose a number
+Escolha um número
+Elige un número
+Scegli un numero
+Nummer wählen
+
+official
+oficial
+oficial
+ufficiale
+offiziell
+
+not connected
+não conectado
+no conectado
+non connesso
+nicht verbunden
+
+Number
+Número
+Número
+Numero
+Nummer
+
+Load numbers
+Carregar números
+Cargar números
+Carica numeri
+Nummern laden
+
+This number is connected by QR code. WhatsApp can block such numbers when they send automatic messages. An official number does not have this risk.
+Este número está conectado por QR code. O WhatsApp pode bloquear números assim quando enviam mensagens automáticas. Um número oficial não tem esse risco.
+Este número está conectado por código QR. WhatsApp puede bloquear estos números cuando envían mensajes automáticos. Un número oficial no tiene este riesgo.
+Questo numero è connesso tramite codice QR. WhatsApp può bloccare questi numeri quando inviano messaggi automatici. Un numero ufficiale non ha questo rischio.
+Diese Nummer ist per QR-Code verbunden. WhatsApp kann solche Nummern sperren, wenn sie automatische Nachrichten senden. Bei einer offiziellen Nummer besteht dieses Risiko nicht.
+
+Choose a template
+Escolha um modelo
+Elige una plantilla
+Scegli un modello
+Vorlage wählen
+
+Template
+Modelo
+Plantilla
+Modello
+Vorlage
+
+This template is no longer approved or was deleted. Choose another one.
+Este modelo não está mais aprovado ou foi excluído. Escolha outro.
+Esta plantilla ya no está aprobada o se eliminó. Elige otra.
+Questo modello non è più approvato o è stato eliminato. Scegline un altro.
+Diese Vorlage ist nicht mehr genehmigt oder wurde gelöscht. Wählen Sie eine andere.
+
+Text
+Texto
+Texto
+Testo
+Text
+
+Choose a number first.
+Escolha um número primeiro.
+Elige primero un número.
+Scegli prima un numero.
+Wählen Sie zuerst eine Nummer.
+
+This number has no approved template. Create one in Bizway Mensagens, under Templates.
+Este número não tem modelo aprovado. Crie um no Bizway Mensagens, em Modelos.
+Este número no tiene ninguna plantilla aprobada. Crea una en Bizway Mensagens, en Plantillas.
+Questo numero non ha modelli approvati. Creane uno in Bizway Mensagens, in Modelli.
+Diese Nummer hat keine genehmigte Vorlage. Erstellen Sie eine in Bizway Mensagens unter Vorlagen.
+
+Choose an order status
+Escolha um status de pedido
+Elige un estado de pedido
+Scegli uno stato dell'ordine
+Bestellstatus wählen
+
+Remove
+Remover
+Quitar
+Rimuovi
+Entfernen
+
+Add a message
+Adicionar mensagem
+Agregar un mensaje
+Aggiungi un messaggio
+Nachricht hinzufügen
+
+Hi {first_name}! Your order {order} at {store} is now: {status}.
+Oi, {first_name}! Seu pedido {order} na {store} agora está: {status}.
+¡Hola, {first_name}! Tu pedido {order} en {store} ahora está: {status}.
+Ciao {first_name}! Il tuo ordine {order} su {store} ora è: {status}.
+Hallo {first_name}! Ihre Bestellung {order} bei {store} hat jetzt den Status: {status}.
+
+Send Again
+Enviar de novo
+Enviar de nuevo
+Invia di nuovo
+Erneut senden
+
+Bizway Mensagens
+Bizway Mensagens
+Bizway Mensagens
+Bizway Mensagens
+Bizway Mensagens
+
+Connection
+Conexão
+Conexión
+Connessione
+Verbindung
+
+Send WhatsApp Messages
+Enviar mensagens de WhatsApp
+Enviar mensajes de WhatsApp
+Invia messaggi WhatsApp
+WhatsApp-Nachrichten senden
+
+API Key
+Chave de API
+Clave de API
+Chiave API
+API-Schlüssel
+
+Create it in Bizway Mensagens, under Developer. It needs the permissions messages:send, messages:read and sessions:read.
+Crie no Bizway Mensagens, em Desenvolvedor. Ela precisa das permissões messages:send, messages:read e sessions:read.
+Créala en Bizway Mensagens, en Desarrollador. Necesita los permisos messages:send, messages:read y sessions:read.
+Creala in Bizway Mensagens, in Sviluppatore. Servono i permessi messages:send, messages:read e sessions:read.
+Erstellen Sie ihn in Bizway Mensagens unter Entwickler. Er braucht die Berechtigungen messages:send, messages:read und sessions:read.
+
+Messages
+Mensagens
+Mensajes
+Messaggi
+Nachrichten
+
+One message for each order status. A status that is not here sends nothing.
+Uma mensagem para cada status de pedido. Um status que não está aqui não envia nada.
+Un mensaje para cada estado de pedido. Un estado que no está aquí no envía nada.
+Un messaggio per ogni stato dell'ordine. Uno stato che non è qui non invia nulla.
+Eine Nachricht für jeden Bestellstatus. Ein Status, der hier fehlt, sendet nichts.
+
+Messages by Order Status
+Mensagens por status do pedido
+Mensajes por estado del pedido
+Messaggi per stato dell'ordine
+Nachrichten nach Bestellstatus
+
+Phone Comes From
+Telefone vem de
+El teléfono viene de
+Il telefono viene da
+Telefonnummer stammt aus
+
+The field of the address where your customers type their mobile. When it is not valid, the phone number field is used.
+O campo do endereço em que os clientes digitam o celular. Quando não é válido, o campo de telefone é usado.
+El campo de la dirección donde tus clientes escriben el móvil. Si no es válido, se usa el campo de teléfono.
+Il campo dell'indirizzo in cui i clienti scrivono il cellulare. Se non è valido, si usa il campo del telefono.
+Das Adressfeld, in das Ihre Kunden die Mobilnummer eingeben. Ist sie ungültig, wird das Telefonfeld verwendet.
+
+Customer Agreement
+Autorização do cliente
+Autorización del cliente
+Consenso del cliente
+Zustimmung des Kunden
+
+How Customers Agree
+Como os clientes autorizam
+Cómo aceptan los clientes
+Come acconsentono i clienti
+So stimmen Kunden zu
+
+WhatsApp requires that customers agree to get messages from your store, by its name. With the box, only orders whose customer ticked it get messages.
+O WhatsApp exige que os clientes aceitem receber mensagens da sua loja, pelo nome dela. Com a caixa, só recebem mensagens os pedidos em que o cliente a marcou.
+WhatsApp exige que los clientes acepten recibir mensajes de tu tienda, por su nombre. Con la casilla, solo reciben mensajes los pedidos cuyo cliente la marcó.
+WhatsApp richiede che i clienti accettino di ricevere messaggi dal tuo negozio, indicato per nome. Con la casella, ricevono messaggi solo gli ordini il cui cliente l'ha spuntata.
+WhatsApp verlangt, dass Kunden Nachrichten Ihres namentlich genannten Shops zustimmen. Mit dem Kästchen erhalten nur Bestellungen Nachrichten, deren Kunde es angekreuzt hat.
+
+Send the chosen messages again?
+Enviar de novo as mensagens escolhidas?
+¿Enviar de nuevo los mensajes elegidos?
+Inviare di nuovo i messaggi scelti?
+Die ausgewählten Nachrichten erneut senden?
+
+Send again
+Enviar de novo
+Enviar de nuevo
+Invia di nuovo
+Erneut senden
+
+Date
+Data
+Fecha
+Data
+Datum
+
+Order
+Pedido
+Pedido
+Ordine
+Bestellung
+
+Order Status
+Status do pedido
+Estado del pedido
+Stato dell'ordine
+Bestellstatus
+
+Phone
+Telefone
+Teléfono
+Telefono
+Telefon
+
+Message
+Mensagem
+Mensaje
+Messaggio
+Nachricht
+
+Reason
+Motivo
+Motivo
+Motivo
+Grund

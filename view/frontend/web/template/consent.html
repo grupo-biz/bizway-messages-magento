@@ -1,0 +1,6 @@
+<!-- ko if: isVisible -->
+<div class="field choice">
+    <input type="checkbox" class="checkbox" data-bind="checked: agreed, attr: {id: getId($context)}"/>
+    <label class="label" data-bind="attr: {for: getId($context)}"><span data-bind="text: wording"></span></label>
+</div>
+<!-- /ko -->

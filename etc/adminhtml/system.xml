@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <section id="bizway_messages" translate="label" type="text" sortOrder="350" showInDefault="1" showInWebsite="1" showInStore="1">
+            <label>Bizway Mensagens</label>
+            <tab>sales</tab>
+            <resource>Bizway_Messages::config</resource>
+            <group id="connection" translate="label" type="text" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Connection</label>
+                <field id="enabled" translate="label" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Send WhatsApp Messages</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="api_key" translate="label comment" type="obscure" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="0">
+                    <label>API Key</label>
+                    <comment>Create it in Bizway Mensagens, under Developer. It needs the permissions messages:send, messages:read and sessions:read.</comment>
+                    <backend_model>Bizway\Messages\Model\Config\Backend\ApiKey</backend_model>
+                </field>
+                <field id="number" translate="label" type="text" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Number</label>
+                    <frontend_model>Bizway\Messages\Block\Adminhtml\Config\Number</frontend_model>
+                    <backend_model>Bizway\Messages\Model\Config\Backend\Number</backend_model>
+                </field>
+            </group>
+            <group id="messages" translate="label comment" type="text" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Messages</label>
+                <comment>One message for each order status. A status that is not here sends nothing.</comment>
+                <field id="by_status" translate="label" type="text" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Messages by Order Status</label>
+                    <frontend_model>Bizway\Messages\Block\Adminhtml\Config\MessagesByStatus</frontend_model>
+                    <backend_model>Bizway\Messages\Model\Config\Backend\MessagesByStatus</backend_model>
+                </field>
+                <field id="phone_field" translate="label comment" type="select" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Phone Comes From</label>
+                    <comment>The field of the address where your customers type their mobile. When it is not valid, the phone number field is used.</comment>
+                    <source_model>Bizway\Messages\Model\Config\Source\PhoneField</source_model>
+                </field>
+            </group>
+            <group id="consent" translate="label" type="text" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Customer Agreement</label>
+                <field id="mode" translate="label comment" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>How Customers Agree</label>
+                    <comment>WhatsApp requires that customers agree to get messages from your store, by its name. With the box, only orders whose customer ticked it get messages.</comment>
+                    <source_model>Bizway\Messages\Model\Config\Source\ConsentMode</source_model>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>

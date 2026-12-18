@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<phpunit bootstrap="bootstrap.php" colors="true" cacheResult="false">
+    <testsuites>
+        <testsuite name="unit"><directory>/module/Test/Unit</directory></testsuite>
+        <testsuite name="store"><directory>/module/Test/Integration</directory></testsuite>
+    </testsuites>
+</phpunit>

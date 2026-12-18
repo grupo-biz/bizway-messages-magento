@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <bizway_messages>
+            <connection>
+                <enabled>0</enabled>
+                <!-- No field in the admin. For tests: CONFIG__DEFAULT__BIZWAY_MESSAGES__CONNECTION__API_URL -->
+                <api_url>https://api.messages.bizway.com.br</api_url>
+            </connection>
+            <messages>
+                <phone_field>telephone</phone_field>
+            </messages>
+            <consent>
+                <mode>checkout</mode>
+            </consent>
+        </bizway_messages>
+    </default>
+</config>

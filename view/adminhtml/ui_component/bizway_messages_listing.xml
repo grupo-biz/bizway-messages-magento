@@ -1,0 +1,102 @@
+<?xml version="1.0"?>
+<listing xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Ui:etc/ui_configuration.xsd">
+    <argument name="data" xsi:type="array">
+        <item name="js_config" xsi:type="array">
+            <item name="provider" xsi:type="string">bizway_messages_listing.bizway_messages_listing_data_source</item>
+        </item>
+    </argument>
+    <settings>
+        <spinner>message_columns</spinner>
+        <deps>
+            <dep>bizway_messages_listing.bizway_messages_listing_data_source</dep>
+        </deps>
+    </settings>
+    <dataSource name="bizway_messages_listing_data_source" component="Magento_Ui/js/grid/provider">
+        <settings>
+            <storageConfig>
+                <param name="indexField" xsi:type="string">message_id</param>
+            </storageConfig>
+            <updateUrl path="mui/index/render"/>
+        </settings>
+        <aclResource>Bizway_Messages::messages</aclResource>
+        <dataProvider class="Magento\Framework\View\Element\UiComponent\DataProvider\DataProvider" name="bizway_messages_listing_data_source">
+            <settings>
+                <requestFieldName>id</requestFieldName>
+                <primaryFieldName>message_id</primaryFieldName>
+            </settings>
+        </dataProvider>
+    </dataSource>
+    <listingToolbar name="listing_top">
+        <bookmark name="bookmarks"/>
+        <columnsControls name="columns_controls"/>
+        <filters name="listing_filters"/>
+        <massaction name="listing_massaction">
+            <action name="send_again">
+                <settings>
+                    <confirm>
+                        <message translate="true">Send the chosen messages again?</message>
+                        <title translate="true">Send again</title>
+                    </confirm>
+                    <url path="bizway_messages/message/sendAgain"/>
+                    <type>send_again</type>
+                    <label translate="true">Send again</label>
+                </settings>
+            </action>
+        </massaction>
+        <paging name="listing_paging"/>
+    </listingToolbar>
+    <columns name="message_columns">
+        <selectionsColumn name="ids">
+            <settings>
+                <indexField>message_id</indexField>
+            </settings>
+        </selectionsColumn>
+        <column name="queued_at" class="Magento\Ui\Component\Listing\Columns\Date" component="Magento_Ui/js/grid/columns/date">
+            <settings>
+                <filter>dateRange</filter>
+                <dataType>date</dataType>
+                <label translate="true">Date</label>
+                <sorting>desc</sorting>
+            </settings>
+        </column>
+        <column name="order_increment_id">
+            <settings>
+                <filter>text</filter>
+                <label translate="true">Order</label>
+            </settings>
+        </column>
+        <column name="order_status" component="Magento_Ui/js/grid/columns/select">
+            <settings>
+                <options class="Magento\Sales\Ui\Component\Listing\Column\Status\Options"/>
+                <filter>select</filter>
+                <dataType>select</dataType>
+                <label translate="true">Order Status</label>
+            </settings>
+        </column>
+        <column name="phone">
+            <settings>
+                <filter>text</filter>
+                <label translate="true">Phone</label>
+            </settings>
+        </column>
+        <column name="state" component="Magento_Ui/js/grid/columns/select">
+            <settings>
+                <options class="Bizway\Messages\Model\State"/>
+                <filter>select</filter>
+                <dataType>select</dataType>
+                <label translate="true">Message</label>
+            </settings>
+        </column>
+        <column name="reason" class="Bizway\Messages\Ui\Component\Listing\Column\Reason">
+            <settings>
+                <label translate="true">Reason</label>
+                <sortable>false</sortable>
+            </settings>
+        </column>
+        <actionsColumn name="actions" class="Bizway\Messages\Ui\Component\Listing\Column\Actions">
+            <settings>
+                <indexField>message_id</indexField>
+            </settings>
+        </actionsColumn>
+    </columns>
+</listing>

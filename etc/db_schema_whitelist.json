@@ -1,0 +1,40 @@
+{
+    "bizway_messages_message": {
+        "column": {
+            "message_id": true,
+            "order_id": true,
+            "order_increment_id": true,
+            "store_id": true,
+            "order_status": true,
+            "state": true,
+            "reason": true,
+            "phone": true,
+            "request": true,
+            "idempotency_key": true,
+            "api_message_id": true,
+            "attempts": true,
+            "queued_at": true,
+            "next_attempt_at": true,
+            "sent_at": true
+        },
+        "index": {
+            "BIZWAY_MESSAGES_MESSAGE_STATE_NEXT_ATTEMPT_AT": true,
+            "BIZWAY_MESSAGES_MESSAGE_QUEUED_AT": true
+        },
+        "constraint": {
+            "PRIMARY": true,
+            "BIZWAY_MESSAGES_MESSAGE_ORDER_ID_ORDER_STATUS": true,
+            "BIZWAY_MESSAGES_MESSAGE_ORDER_ID_SALES_ORDER_ENTITY_ID": true
+        }
+    },
+    "bizway_messages_consent": {
+        "column": {
+            "quote_id": true,
+            "wording": true,
+            "agreed_at": true
+        },
+        "constraint": {
+            "PRIMARY": true
+        }
+    }
+}

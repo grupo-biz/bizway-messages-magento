@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd">
+    <menu>
+        <add id="Bizway_Messages::messages" title="WhatsApp Messages" translate="title" module="Bizway_Messages" sortOrder="90"
+             parent="Magento_Sales::sales_operation" action="bizway_messages/message/index" resource="Bizway_Messages::messages"/>
+    </menu>
+</config>

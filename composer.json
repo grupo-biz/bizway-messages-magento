@@ -1,0 +1,27 @@
+{
+    "name": "grupo-biz/bizway-messages-magento",
+    "description": "WhatsApp order notifications for Magento 2, sent through the Bizway Mensagens API",
+    "type": "magento2-module",
+    "license": "MIT",
+    "keywords": ["magento2", "whatsapp", "order notifications", "bizway"],
+    "support": { "issues": "https://github.com/grupo-biz/bizway-messages-magento/issues" },
+    "require": {
+        "php": ">=8.2",
+        "ext-json": "*",
+        "ext-mbstring": "*",
+        "guzzlehttp/guzzle": "^7.5",
+        "magento/framework": "^103.0.7",
+        "magento/module-backend": "^102.0.7",
+        "magento/module-checkout": "^100.4.7",
+        "magento/module-config": "^101.2.7",
+        "magento/module-quote": "^101.2.7",
+        "magento/module-sales": "^103.0.7",
+        "magento/module-store": "^101.1.7",
+        "magento/module-ui": "^101.2.7"
+    },
+    "autoload": {
+        "files": ["registration.php"],
+        "psr-4": { "Bizway\\Messages\\": "" },
+        "exclude-from-classmap": ["/Test/", "/dev/"]
+    }
+}
